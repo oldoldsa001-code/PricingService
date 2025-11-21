@@ -18,9 +18,9 @@ public sealed class PricingController : ControllerBase
 
     // GET: /api/inventories/{inventoryId}/prices
     [HttpGet("{inventoryId:int}/prices")]
-    public ActionResult GetPrices([FromRoute] int inventoryId)
+    public ActionResult GetPrices([FromRoute] int inventoryId, [FromQuery] bool? isSpecial = null)
     {
-        var list = _pricing.GetProductsPrices(inventoryId);
+        var list = _pricing.GetProductsPrices(inventoryId, isSpecial: isSpecial);
         return Ok(list);
 
 

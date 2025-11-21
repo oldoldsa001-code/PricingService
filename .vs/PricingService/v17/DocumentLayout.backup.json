@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\infrastructure\\repositories\\inmemoryproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\infrastructure\\repositories\\inmemoryproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\infrastructure\\repositories\\inmemoryinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\infrastructure\\repositories\\inmemoryinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\domain\\valueobjects\\timerange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\domain\\valueobjects\\timerange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\domain\\rules\\pricingrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\domain\\rules\\pricingrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\domain\\entities\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\domain\\entities\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\domain\\entities\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\domain\\entities\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\application\\service\\price\\pricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\application\\service\\price\\pricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\application\\iservice\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\application\\iservice\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\application\\iservice\\iinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\application\\iservice\\iinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\application\\iservice\\price\\ipricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\application\\iservice\\price\\ipricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\application\\dtos\\productpricedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\application\\dtos\\productpricedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|c:\\users\\hrirh\\onedrive\\desktop\\pricingservice\\pricingservice\\pricingservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{970BB807-5ED7-4B94-9540-5110333749F9}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\pricingservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PricingController.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Controllers\\PricingController.cs",
+              "RelativeDocumentMoniker": "PricingService\\Controllers\\PricingController.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Controllers\\PricingController.cs",
+              "RelativeToolTip": "PricingService\\Controllers\\PricingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:35:03.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PricingService.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Application\\Service\\Price\\PricingService.cs",
+              "RelativeDocumentMoniker": "PricingService\\Application\\Service\\Price\\PricingService.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Application\\Service\\Price\\PricingService.cs",
+              "RelativeToolTip": "PricingService\\Application\\Service\\Price\\PricingService.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:34:07.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Domain\\Entities\\Inventory.cs",
+              "RelativeDocumentMoniker": "PricingService\\Domain\\Entities\\Inventory.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Domain\\Entities\\Inventory.cs",
+              "RelativeToolTip": "PricingService\\Domain\\Entities\\Inventory.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:29:03.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InventoryItem.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Domain\\Entities\\InventoryItem.cs",
+              "RelativeDocumentMoniker": "PricingService\\Domain\\Entities\\InventoryItem.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Domain\\Entities\\InventoryItem.cs",
+              "RelativeToolTip": "PricingService\\Domain\\Entities\\InventoryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:27:05.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "PricingService\\Domain\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "PricingService\\Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:26:26.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PricingRule.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Domain\\Rules\\PricingRule.cs",
+              "RelativeDocumentMoniker": "PricingService\\Domain\\Rules\\PricingRule.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Domain\\Rules\\PricingRule.cs",
+              "RelativeToolTip": "PricingService\\Domain\\Rules\\PricingRule.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:28:31.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TimeRange.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Domain\\ValueObjects\\TimeRange.cs",
+              "RelativeDocumentMoniker": "PricingService\\Domain\\ValueObjects\\TimeRange.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Domain\\ValueObjects\\TimeRange.cs",
+              "RelativeToolTip": "PricingService\\Domain\\ValueObjects\\TimeRange.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:27:58.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InMemoryInventoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Infrastructure\\Repositories\\InMemoryInventoryRepository.cs",
+              "RelativeDocumentMoniker": "PricingService\\Infrastructure\\Repositories\\InMemoryInventoryRepository.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Infrastructure\\Repositories\\InMemoryInventoryRepository.cs",
+              "RelativeToolTip": "PricingService\\Infrastructure\\Repositories\\InMemoryInventoryRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAoAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:33:30.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InMemoryProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Infrastructure\\Repositories\\InMemoryProductRepository.cs",
+              "RelativeDocumentMoniker": "PricingService\\Infrastructure\\Repositories\\InMemoryProductRepository.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Infrastructure\\Repositories\\InMemoryProductRepository.cs",
+              "RelativeToolTip": "PricingService\\Infrastructure\\Repositories\\InMemoryProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:32:08.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Program.cs",
+              "RelativeDocumentMoniker": "PricingService\\Program.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Program.cs",
+              "RelativeToolTip": "PricingService\\Program.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAACoAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:35:20.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Application\\IService\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "PricingService\\Application\\IService\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Application\\IService\\IProductRepository.cs",
+              "RelativeToolTip": "PricingService\\Application\\IService\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:31:26.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IInventoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Application\\IService\\IInventoryRepository.cs",
+              "RelativeDocumentMoniker": "PricingService\\Application\\IService\\IInventoryRepository.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Application\\IService\\IInventoryRepository.cs",
+              "RelativeToolTip": "PricingService\\Application\\IService\\IInventoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:31:47.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IPricingService.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Application\\IService\\Price\\IPricingService.cs",
+              "RelativeDocumentMoniker": "PricingService\\Application\\IService\\Price\\IPricingService.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Application\\IService\\Price\\IPricingService.cs",
+              "RelativeToolTip": "PricingService\\Application\\IService\\Price\\IPricingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:30:31.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductPriceDto.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Application\\Dtos\\ProductPriceDto.cs",
+              "RelativeDocumentMoniker": "PricingService\\Application\\Dtos\\ProductPriceDto.cs",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Application\\Dtos\\ProductPriceDto.cs",
+              "RelativeToolTip": "PricingService\\Application\\Dtos\\ProductPriceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:30:00.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PricingService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PricingService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T06:51:45.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PricingService.csproj",
+              "DocumentMoniker": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\PricingService.csproj",
+              "RelativeDocumentMoniker": "PricingService\\PricingService.csproj",
+              "ToolTip": "C:\\Users\\hrirh\\OneDrive\\Desktop\\PricingService\\PricingService\\PricingService.csproj",
+              "RelativeToolTip": "PricingService\\PricingService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-10T16:29:31.503Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

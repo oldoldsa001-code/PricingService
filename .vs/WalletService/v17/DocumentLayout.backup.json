@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hrirh\\Downloads\\Telegram Desktop\\PricingService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07C0C51E-5842-4E98-8E4E-4AFFA1C60EA8}|WalletService\\WalletService.csproj|c:\\users\\hrirh\\downloads\\telegram desktop\\pricingservice\\walletservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07C0C51E-5842-4E98-8E4E-4AFFA1C60EA8}|WalletService\\WalletService.csproj|solutionrelative:walletservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07C0C51E-5842-4E98-8E4E-4AFFA1C60EA8}|WalletService\\WalletService.csproj|c:\\users\\hrirh\\downloads\\telegram desktop\\pricingservice\\walletservice\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{07C0C51E-5842-4E98-8E4E-4AFFA1C60EA8}|WalletService\\WalletService.csproj|solutionrelative:walletservice\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hrirh\\Downloads\\Telegram Desktop\\PricingService\\WalletService\\Program.cs",
+              "RelativeDocumentMoniker": "WalletService\\Program.cs",
+              "ToolTip": "C:\\Users\\hrirh\\Downloads\\Telegram Desktop\\PricingService\\WalletService\\Program.cs",
+              "RelativeToolTip": "WalletService\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAnwBcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T05:44:04.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\hrirh\\Downloads\\Telegram Desktop\\PricingService\\WalletService\\README.md",
+              "RelativeDocumentMoniker": "WalletService\\README.md",
+              "ToolTip": "C:\\Users\\hrirh\\Downloads\\Telegram Desktop\\PricingService\\WalletService\\README.md",
+              "RelativeToolTip": "WalletService\\README.md",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-14T05:42:45.858Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

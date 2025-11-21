@@ -17,7 +17,7 @@ namespace PricingService.Application.Service.Price
             _productRepo = productRepo;
         }
 
-        public List<ProductPriceDto> GetProductsPrices(int inventoryId, DateTime? at = null)
+        public List<ProductPriceDto> GetProductsPrices(int inventoryId, DateTime? at = null, bool? isSpecial = null)
         {
             var inv = _inventoryRepo.GetById(inventoryId);
             if (inv == null)
@@ -28,7 +28,15 @@ namespace PricingService.Application.Service.Price
             var now = (at ?? DateTime.UtcNow).ToLocalTime();
             var nowTime = TimeOnly.FromDateTime(now);
 
-            bool specialMode = inv.IsSpecialActive;
+            bool specialMode;
+            if (isSpecial.HasValue)
+            {
+                specialMode = isSpecial.Value;
+            }
+            else
+            {
+                specialMode = inv.IsSpecialActive;
+            }
 
             var productIds = new List<Guid>();
             foreach (var item in inv.Items)
